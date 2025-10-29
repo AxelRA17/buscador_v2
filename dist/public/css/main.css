@@ -1,0 +1,15 @@
+body{
+    background-color: #ceebff;
+}
+
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#bloque-texto {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#in_palabra, #in_reemplazo {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
